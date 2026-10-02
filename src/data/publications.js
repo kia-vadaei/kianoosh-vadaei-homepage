@@ -22,6 +22,26 @@ export const publications = [
       }
     ]
   },
+
+
+  {
+    title: 'Don’t Waste the Noise: Importance-Guided Perturbation Allocation under Joint Global and Local Constraints',
+    venue: 'arXiv preprint, 2026',
+    note: 'Co-First Author',
+    category: 'adversarial',
+    authors: 'Melika Shirian, Kianoosh Vadaei',
+    abstract:
+      'This work studies perturbation allocation under a shared global ℓ1 budget with local capacity constraints, introducing a centered importance-guided mechanism that steers perturbation toward model-sensitive regions without changing the feasible threat model.',
+    badges: [],
+    links: [
+      {
+        label: 'ArXiv',
+        href: 'https://arxiv.org/abs/2610.00861',
+        featured: true
+      }
+    ]
+  },
+
   {
     title: 'Adaptive Chunking for VideoRAG Pipelines with a Newly Gathered Bilingual Educational Dataset',
     venue: 'CSICC 2025, 29th International Computer Conference, Computer Society of Iran, Tehran',
