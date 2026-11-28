@@ -1,21 +1,22 @@
 {
-  "name": "kianoosh-portfolio",
-  "private": true,
+  "name": "kianoosh-vadaei-academic-homepage",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "node scripts/assets.mjs && vite",
+    "build": "node scripts/assets.mjs && vite build && node scripts/prerender.mjs && node scripts/validate.mjs",
+    "preview": "vite preview",
+    "check": "node scripts/validate.mjs"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "clsx": "latest",
-    "framer-motion": "latest",
-    "lucide-react": "latest",
-    "vite": "latest",
-    "react": "latest",
-    "react-dom": "latest"
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "vite": "^7.2.0"
+  }
 }

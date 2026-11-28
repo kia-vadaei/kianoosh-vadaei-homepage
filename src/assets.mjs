@@ -1,0 +1,1 @@
+export const assets = [".DS_Store","Kianoosh_Vadaei_CV.pdf","figures","icons.svg","logo.png","portrait-2.png","portrait-placeholder.svg","portrait.png","social-card.png","studyvisor-logo.png","figures/civil-time-reasoning2.png"];
