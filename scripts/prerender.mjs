@@ -8,7 +8,7 @@ const out=new URL('../dist/',import.meta.url), root=out.pathname;
 const template=readFileSync(new URL('index.html',out),'utf8');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-const person={'@type':'Person','@id':`${site.url}/#person`,name:site.name,url:`${site.url}/`,email:`mailto:${site.email}`,jobTitle:'AI researcher',alumniOf:{'@type':'CollegeOrUniversity',name:site.institution},sameAs:[site.scholar,site.github,site.linkedin],knowsAbout:['Adversarial robustness','Trustworthy artificial intelligence','Multimodal representation learning','Self-supervised learning','Machine reasoning','Computational neuroscience']};
+const person={'@type':'Person','@id':`${site.url}/#person`,name:site.name,url:`${site.url}/`,email:`mailto:${site.email}`,jobTitle:'AI researcher',alumniOf:{'@type':'CollegeOrUniversity',name:site.institution},sameAs:[site.scholar,site.github,site.linkedin],knowsAbout:['Adversarial robustness','Representational geometry','Trustworthy artificial intelligence','Multimodal representation learning','Self-supervised learning','Explainable deep learning','Video understanding','NeuroAI','Computational neuroscience']};
 // Do not assert graduation or current institutional employment from a dated CV.
 delete person.alumniOf;
 const scholarly=p=>({'@type':'ScholarlyArticle','@id':`${site.url}/publications/${p.id}/#article`,headline:p.title,name:p.title,author:p.authors.map(n=>n===site.name?{'@id':person['@id']}:{'@type':'Person',name:n}),description:p.summary,url:p.url,sameAs:p.url,...(p.date?{datePublished:p.date}:{}),inLanguage:'en'});
