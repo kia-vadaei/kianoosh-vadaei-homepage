@@ -5,3 +5,6 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 /assets/*
   Cache-Control: public, max-age=3600
+/assets/Kianoosh_Vadaei_CV.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline
