@@ -34,10 +34,10 @@ for(const paper of papers){
 }
 if(!sitemap.includes('<priority>0.9</priority>'))throw Error('Sitemap priorities missing');
 const eegPage=readFileSync(join(root,'publications/eeg-alignment/index.html'),'utf8');
-for(const required of ['youtube-nocookie.com/embed/rD0CLDKtR2Q','"@type":"VideoObject"','Does Making AI More Robust Make It More Human-Like?','2026-12-12','PT3M30S','Transcript','property="og:video"','max-video-preview:-1','i.ytimg.com/vi/rD0CLDKtR2Q/maxresdefault.jpg'])if(!eegPage.includes(required))throw Error('EEG page missing '+required);
+for(const required of ['youtube-nocookie.com/embed/ejao3Mbf6ro','"@type":"VideoObject"','Does Making AI More Robust Make It More Human-Like?','2026-12-12','PT3M30S','Transcript','property="og:video"','max-video-preview:-1','i.ytimg.com/vi/ejao3Mbf6ro/maxresdefault.jpg'])if(!eegPage.includes(required))throw Error('EEG page missing '+required);
 if(!eegPage.includes('mainEntity'))throw Error('EEG page should keep the paper as the main entity');
 if(!sitemap.includes('xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"'))throw Error('Sitemap missing video namespace');
-if(!sitemap.includes('<video:player_loc>https://www.youtube-nocookie.com/embed/rD0CLDKtR2Q</video:player_loc>'))throw Error('Sitemap missing EEG video player');
+if(!sitemap.includes('<video:player_loc>https://www.youtube-nocookie.com/embed/ejao3Mbf6ro</video:player_loc>'))throw Error('Sitemap missing EEG video player');
 if(!sitemap.includes('<video:duration>210</video:duration>'))throw Error('Sitemap missing EEG video duration');
 const eegSitemap=sitemap.split('\n').find(line=>line.includes('/publications/eeg-alignment/'))||'';
 if(!eegSitemap||eegSitemap.includes('<priority>0.9</priority>')||eegSitemap.includes('<priority>1.0</priority>'))throw Error('EEG preprint sitemap priority should stay below the EACL and Semantic Apertures pages');
