@@ -26,7 +26,7 @@ const lastmodFor=path=>{
  const paper=papers.find(item=>path===`/publications/${item.id}/`);
  return [paper?.date,paper?.video?.uploadDate].filter(Boolean).sort().at(-1)||'';
 };
-const person={'@type':'Person','@id':`${site.url}/#person`,name:site.name,url:`${site.url}/`,email:`mailto:${site.email}`,jobTitle:'AI researcher',sameAs:[site.scholar,site.github,site.linkedin,site.x,site.youtube].filter(Boolean),knowsAbout:['Adversarial robustness','Representational geometry','Trustworthy artificial intelligence','Multimodal representation learning','Self-supervised learning','Explainable deep learning','Video understanding','NeuroAI','Computational neuroscience']};
+const person={'@type':'Person','@id':`${site.url}/#person`,name:site.name,url:`${site.url}/`,email:`mailto:${site.email}`,jobTitle:'AI researcher',sameAs:[site.scholar,site.orcid,site.github,site.linkedin,site.x,site.youtube,site.instagram].filter(Boolean),knowsAbout:['Adversarial robustness','Representational geometry','Trustworthy artificial intelligence','Multimodal representation learning','Self-supervised learning','Explainable deep learning','Video understanding','NeuroAI','Computational neuroscience']};
 const scholarly=p=>{
  const doi=p.doi?`https://doi.org/${p.doi}`:null;
  const page=`${site.url}/publications/${p.id}/`;

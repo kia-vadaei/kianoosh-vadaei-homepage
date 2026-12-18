@@ -4,6 +4,8 @@ export const site = {
   github:'https://github.com/kia-vadaei', linkedin:'https://www.linkedin.com/in/kianoosh-vadaei-0aa58611b/',
   x:'https://x.com/kia_hastam',
   youtube:'https://www.youtube.com/@KianooshVadaei',
+  instagram:'https://www.instagram.com/kianoosh.vadaei/',
+  orcid:'https://orcid.org/0009-0000-5236-7056',
   cv:'/assets/Kianoosh_Vadaei_CV.pdf',
   description:'Kianoosh Vadaei — AI researcher working on adversarial robustness, representational geometry, trustworthy AI, multimodal and self-supervised learning, explainable deep learning, video understanding, and NeuroAI.',
   institution:'University of Isfahan',
